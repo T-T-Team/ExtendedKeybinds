@@ -1,2 +1,2 @@
-# Release 1.0.0+26.1.2
-- Backported to 26.1.2
+# Release 1.1.0+26.1.2
+- Expanded API for easier keybind configuration
