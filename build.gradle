@@ -63,6 +63,13 @@ configurations {
 
 repositories {
     maven { url "https://repo.repsy.io/toma/public" }
+    maven {
+        url "https://repo.repsy.io/toma/development"
+        credentials {
+            username project.findProperty("MAVEN_USERNAME")?.toString() ?: ""
+            password project.findProperty("MAVEN_PASSWORD")?.toString() ?: ""
+        }
+    }
 }
 
 dependencies {

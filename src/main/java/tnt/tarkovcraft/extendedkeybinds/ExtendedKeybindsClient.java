@@ -6,7 +6,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.Options;
 import net.minecraft.client.gui.components.spectator.SpectatorGui;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.util.Mth;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
@@ -87,7 +86,7 @@ public class ExtendedKeybindsClient {
             if (spectatorGui.isMenuActive()) {
                 spectatorGui.onMouseScrolled(-wheel);
             } else {
-                float speed = Mth.clamp(player.getAbilities().getFlyingSpeed() + wheel * 0.005F, 0.0F, 0.2F);
+                float speed = Math.clamp(player.getAbilities().getFlyingSpeed() + wheel * 0.005F, 0.0F, 0.2F);
                 player.getAbilities().setFlyingSpeed(speed);
             }
             event.setCanceled(true);

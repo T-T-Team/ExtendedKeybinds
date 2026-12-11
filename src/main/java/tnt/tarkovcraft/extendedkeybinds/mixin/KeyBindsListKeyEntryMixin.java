@@ -53,12 +53,12 @@ public abstract class KeyBindsListKeyEntryMixin {
     }
 
     @Inject(method = "extractContent", at = @At("TAIL"))
-    private void extendedkeybinds$render(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean hovered, float a, CallbackInfo ci) {
+    private void extendedkeybinds$render(GuiGraphicsExtractor graphics, boolean hovered, CallbackInfo ci) {
         Button button = this.extendedkeybinds$modeButton;
-        if (button != null && button.visible) {
+        if (button != null && button.isVisible()) {
             // gap between conflict and buttons is 7px
             button.setPosition(this.changeButton.getX() - 7 - ExtendedKeybindsApi.BUTTON_SIZE, this.changeButton.getY());
-            button.extractRenderState(graphics, mouseX, mouseY, a);
+            button.extractRenderState(graphics);
         }
     }
 
