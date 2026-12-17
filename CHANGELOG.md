@@ -1,2 +1,2 @@
-# Release 1.1.0+26.4
-- Expanded API for easier keybind configuration
+# Release 1.1.0+26.4.1
+- Updated to Minecraft 26.4.1
